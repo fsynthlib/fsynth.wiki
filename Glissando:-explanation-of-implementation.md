@@ -30,6 +30,7 @@ The indefinite integral would be equal to:
 ![latex](https://latex.codecogs.com/gif.latex?%5Cint%20f%28t%29%20dt%20%3D%20%5Cfrac%7Bc%202%5E%7Bat%20&plus;%20b%7D%7D%7Baln2%7D%20&plus;%20C)
 
 What we actually need is time elapsed from moment 0 to the current moment `t`, so it would be the following definite integral:
+
 ![latex](https://latex.codecogs.com/gif.latex?%5Cint%20_0%20%5Et%20f%28t%29%20dt%20%3D%20%5Cfrac%7Bc%202%5E%7Bat%20&plus;%20b%7D%7D%7Baln2%7D%20-%20%5Cfrac%7Bc%202%5Eb%7D%7Baln2%7D%20%3D%20%5Cfrac%7Bc%282%5E%7Bat&plus;b%7D-2%5Eb%29%7D%7Baln2%7D)
 
 which concludes the explanation of the convoluted implementation of glissando in fsynth.
